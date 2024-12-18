@@ -23,9 +23,6 @@
 ### 0.1 测试项目
 *	fail2ban 测试通过（24.11.26 zx）
 *	stp 未测试
-## 1.	修改Root密码与登录权限
-Discipline#3387
-PermintRootLogin no
 ## 2.	apt update && apt upgrade && apt autoclean
 
 ## 3.	关闭ping功能，隐藏扫描（未成功）
